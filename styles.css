@@ -1,0 +1,122 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap');
+
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: "Merriweather", serif;
+}
+
+body{
+background:linear-gradient(#6d7580,#4f5560);
+min-height:100vh;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:flex-start;
+padding-top:60px;
+color:white;
+}
+
+.perfil{
+text-align:center;
+margin-bottom:30px;
+}
+
+h1{
+    font-size: 28px;
+}
+.logo{
+width:90px;
+height:90px;
+border-radius:50%;
+margin-bottom:10px;
+}
+
+.descricao{
+font-size:18px;
+opacity:0.8;
+}
+
+main{
+width:100%;
+max-width:550px;
+padding:20px;
+}
+
+.botoes{
+display:flex;
+flex-direction:column;
+gap:20px;
+}
+
+/* BOTÕES */
+
+.link-button{
+
+position:relative;
+
+display:flex;
+align-items:center;
+justify-content:center;
+text-decoration:none;
+color:white;
+font-weight:bold;
+border:2px solid white;
+padding:18px;
+font-size:18px;
+letter-spacing: 1px;
+border-radius:30px;
+transition:0.3s;
+
+}
+
+/* ÍCONE */
+
+.link-button img{
+
+position:absolute;
+left:20px;
+
+width:24px;
+height:24px;
+
+}
+
+/* HOVER */
+
+.link-button:hover{
+background:white;
+color:#333;
+transform:scale(1.02);
+}
+
+footer{
+margin-top:30px;
+font-size:20px;
+opacity:0.6;
+
+}
+
+/* Responsividade */
+
+@media (max-width:480px){
+
+main{
+padding:15px;
+}
+
+.link-button{
+padding:14px;
+font-size:14px;
+}
+
+.logo{
+width:80px;
+height:80px;
+}
+
+}
